@@ -1,0 +1,40 @@
+# ROS2
+build/
+install/
+log/
+
+# Colcon
+.colcon/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Linux
+*.swp
+
+# Gazebo
+*.db
+
+# ROS Bags
+*.db3
+*.mcap
+
+# Docker
+*.tar
+
+# Environment
+.env
+
+# Cache
+.cache/
+
+# Temporary files
+*.tmp
